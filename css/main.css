@@ -1,0 +1,4124 @@
+body{
+    padding: 0px;
+    margin: 0px;
+    overflow-x: hidden;
+}
+
+
+
+:root{
+    --all-background: rgb(27, 27, 46);
+    --all-width: 100%;
+    --all-height: 3790px;
+    --nav-width: 90%;
+    --nav-height: 50px;
+    --inp1-width: 70px;
+    --inp1-height: 28px;
+    --main1-background: rgba(59, 32, 82, 0.438);
+    --main1-width: 84%;
+    --main1-height: 3690px;
+    --nav3-width: 94%;
+    --nav3-height: 125px;
+    --nav3-background: rgba(59, 32, 82, 0.212);
+    --nav3-radius: 14px;
+    --SignUp-width: 100%;
+    --SignUp-height: 632px;
+    --SignUp-radius: 30px;
+}
+
+
+
+
+.all{
+    width: var(--all-width);
+    height: var(--all-height);
+    background-color: var(--all-background);
+
+}
+
+
+
+
+
+.all .nav{
+    width: var(--nav-width);
+    height: var(--nav-height);
+    background-color: var(--all-background);
+    position: relative;
+    right: 5%;
+    float: right;
+}
+
+
+
+
+.all .nav a .inp1{
+    width: var(--inp1-width);
+    height: var(--inp1-height);
+    background-color: var(--all-background);
+    border-radius: 20px;
+    border: none;
+    box-shadow: 0px 0px 1px 1px rgba(255, 255, 255, 0.219);
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    float: right;
+    position: relative;
+    top: 13px;
+    right: 45px;
+    animation-name: inp1, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+.all .nav .inp1:hover{
+    color: var(--all-background);
+    background-color: white;
+    box-shadow: 0px 0px 2px 2px black;
+    transition: 0.3s;
+}
+
+
+
+
+@keyframes inp1{
+    0%{
+        position: relative;
+        right: -300px;
+        top: -200px;
+    }
+
+
+    100%{
+        position: relative;
+        top: 13px;
+        right: 45px;
+    }
+}
+
+
+
+
+.all .nav .p1{
+    float: right;
+    position: relative;
+    right: 380px;
+    top: 3px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 14px;
+    animation-name: p1, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+.all .nav .p1:hover{
+    color: rgb(89, 37, 138);
+    transition: 0.2s;
+    text-shadow: 0px 0px 1px rgb(123, 30, 185);
+}
+
+
+
+
+
+@keyframes p1{
+    0%{
+        position: relative;
+        top: -200px;
+    }
+
+
+    100%{
+        position: relative;
+        right: 380px;
+        top: 3px;
+    }
+}
+
+
+
+
+
+.all .nav .p2{
+    float: right;
+    position: relative;
+    right: 410px;
+    top: 3px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 14px;
+    animation-name: p2, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+
+.all .nav .p2:hover{
+    color: rgb(89, 37, 138);
+    transition: 0.2s;
+    text-shadow: 0px 0px 1px rgb(123, 30, 185);
+}
+
+
+
+
+
+@keyframes p2{
+    0%{
+        position: relative;
+        top: -200px;
+    }
+
+
+    100%{
+        position: relative;
+        right: 410px;
+        top: 3px;
+    }
+}
+
+
+
+
+
+.all .nav .p3{
+    float: right;
+    position: relative;
+    right: 440px;
+    top: 3px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 14px;
+    animation-name: p3, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+.all .nav .p3:hover{
+    color: rgb(89, 37, 138);
+    transition: 0.2s;
+    text-shadow: 0px 0px 1px rgb(123, 30, 185);
+}
+
+
+
+
+
+
+@keyframes p3{
+    0%{
+        position: relative;
+        top: -200px;
+    }
+
+
+    100%{
+        position: relative;
+        right: 440px;
+        top: 3px;
+    }
+}
+
+
+
+
+
+.all .nav .p4{
+    float: right;
+    position: relative;
+    right: 470px;
+    top: 3px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 14px;
+    animation-name: p4, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+
+.all .nav .p4:hover{
+    color: rgb(89, 37, 138);
+    transition: 0.2s;
+    text-shadow: 0px 0px 1px rgb(123, 30, 185);
+}
+
+
+
+
+@keyframes p4{
+    0%{
+        position: relative;
+        top: -200px;
+    }
+
+
+    100%{
+        position: relative;
+        right: 470px;
+        top: 3px;
+    }
+}
+
+
+
+
+.all .nav .p5{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 19px;
+    color: white;
+    float: right;
+    position: relative;
+    right: 770px;
+    top: -4px;
+    animation-name: p5, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+@keyframes p5{
+    0%{
+        position: relative;
+        right: 1100px;
+        top: -200px;
+    }
+
+
+    100%{
+        position: relative;
+        right: 770px;
+        top: -4px;
+    }
+}
+
+
+
+
+.all .main1{
+    width: var(--main1-width);
+    height: var(--main1-height);
+    background-color: var(--main1-background);
+    float: right;
+    position: relative;
+    right: 8%;
+    border-radius: 30px;
+    animation-name: main1, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+    overflow: hidden;
+}
+
+
+
+
+
+@keyframes main1{
+
+    0%{
+        background-color: rgba(59, 32, 82, 0);
+    }
+
+
+    100%{
+        background-color: rgba(59, 32, 82, 0.438);
+    }
+}
+
+
+
+
+
+.all .main1 .inp2{
+    width: var(--inp1-width);
+    height: var(--inp1-height);
+    background-color: var(--main1-background);
+    border-radius: 20px;
+    border: none;
+    color: white;
+    box-shadow: 0px 0px 1px 1px rgba(255, 255, 255, 0.219);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    float: right;
+    position: relative;
+    right: 940px;
+    top: 30px;
+    animation-name: inp2, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+.all .main1 .inp2:hover{
+    color: var(--all-background);
+    background-color: white;
+    box-shadow: 0px 0px 2px 2px black;
+    transition: 0.3s;
+}
+
+
+
+
+@keyframes inp2{
+    0%{
+        position: relative;
+        right: 1100px;
+        top: 30px;
+    }
+
+
+
+    100%{
+        position: relative;
+        right: 940px;
+        top: 30px;
+    }
+}
+
+
+
+
+.all .main1 .p6{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 62px;
+    float: right;
+    color: white;
+    position: relative;
+    right: 405px;
+    top: 18px;
+    animation-name: p6, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+@keyframes p6{
+    0%{
+        position: relative;
+        right: 800px;
+        top: 18px;
+    }
+
+
+
+    100%{
+        position: relative;
+        right: 405px;
+        top: 18px;
+    }
+}
+
+
+
+
+
+.all .main1 .p7{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    float: right;
+    position: relative;
+    right: 504px;
+    top: -115px;
+    animation-name: p7, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+@keyframes p7{
+    0%{
+        position: relative;
+        right: 850px;
+        top: -115px;
+    }
+
+
+
+    100%{
+        position: relative;
+        right: 504px;
+        top: -115px;
+    }
+}
+
+
+
+
+
+.all .main1 .nav2{
+    width: 255px;
+    height: 34px;
+    background-color: black;
+    border-radius: 20px;
+    box-shadow: -1px -1px 1px 0.3px rgba(255, 255, 255, 0.219);
+    float: right;
+    position: relative;
+    right: 252px;
+    top: -30px;
+    animation-name: nav2, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+@keyframes nav2{
+    0%{
+        position: relative;
+        right: 550px;
+        top: -30px;
+    }
+
+
+
+    100%{
+        position: relative;
+        right: 252px;
+        top: -30px;
+    }
+}
+
+
+
+
+
+.all .main1 .nav2 .part1{
+    width: 80px;
+    height: 28px;
+    background-color: rgb(0, 0, 0);
+    border-radius: 20px;
+    position: relative;
+    top: 2.5px;
+    right: 3px;
+    float: right;
+}
+
+
+
+
+.all .main1 .nav2 .part1:hover{
+    background-color: rgb(20, 61, 194);
+    transition: 0.1s;
+}
+
+
+
+
+.all .main1 .nav2 .part2{
+    width: 80px;
+    height: 28px;
+    background-color: rgb(0, 0, 0);
+    border-radius: 20px;
+    position: relative;
+    top: 2.5px;
+    right: 7px;
+    float: right;
+}
+
+
+
+
+.all .main1 .nav2 .part2:hover{
+    background-color: rgb(20, 61, 194);
+    transition: 0.1s;
+}
+
+
+
+
+.all .main1 .nav2 .part3{
+    width: 80px;
+    height: 28px;
+    background-color: rgb(0, 0, 0);
+    border-radius: 20px;
+    position: relative;
+    top: 2.5px;
+    right: 12px;
+    float: right;
+}
+
+
+
+
+.all .main1 .nav2 .part3:hover{
+    background-color: rgb(20, 61, 194);
+    transition: 0.1s;
+}
+
+
+
+
+.all .main1 .nav2 .part1 .p8{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 11px;
+    text-align: center;
+    position: relative;
+    top: -2px;
+}
+
+
+
+
+.all .main1 .nav2 .part2 .p9{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 11px;
+    text-align: center;
+    position: relative;
+    top: -2px;
+}
+
+
+
+
+.all .main1 .nav2 .part3 .p10{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 11px;
+    text-align: center;
+    position: relative;
+    top: -2px;
+}
+
+
+
+
+.all .main1 .rectangle1{
+    width: 200px;
+    height: 200px;
+    background-color: rgba(255, 255, 255, 0.059);
+    border-radius: 23px;
+    float: right;
+    position: relative;
+    top: 85px;
+    right: -710px;
+    box-shadow: 0px 0px 1px 1px rgba(255, 255, 255, 0.219);
+    animation-name: rectangle1, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+@keyframes rectangle1{
+    
+    0%{
+        position: relative;
+        top: 85px;
+        right: -1100px;
+    }
+
+        
+    100%{
+        position: relative;
+        top: 85px;
+        right: -710px;
+    }
+}
+
+
+
+
+
+.all .main1 .rectangle1 .small-circle1{
+    width: 25px;
+    height: 25px;
+    border-radius: 50px;
+    background-color: rgba(255, 255, 255, 0.16);
+    float: right;
+    position: relative;
+    top: 16px;
+    right: 160px;
+}
+
+
+
+
+.all .main1 .rectangle1 .small-circle1 .ic1{
+    width: 23px;
+    position: relative;
+    left: 1px;
+    top: 1.5px;
+}
+
+
+
+
+.all .main1 .rectangle1 .p11{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    float: right;
+    position: relative;
+    top: 3px;
+    right: 60px;
+}
+
+
+
+
+.all .main1 .rectangle1 .p12{
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-size: 40px;
+    float: right;
+    position: relative;
+    top: -35px;
+    right: 60px;
+
+}
+
+
+
+
+.all .main1 .rectangle1 .p13{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    float: right;
+    position: relative;
+    right: -108px;
+    font-size: 13px;
+    top: 13px;
+}
+
+
+
+
+.all .main1 .rectangle1 .p14{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    float: right;
+    position: relative;
+    right: 12px;
+    font-size: 12px;
+    top: -78px;
+}
+
+
+
+
+.all .main1 .rectangle1 .blue1{
+    width: 86%;
+    height: 30px;
+    background-color: rgb(22, 22, 180);
+    border-radius: 20px;
+    box-shadow: 0px 0px 2px 1px rgba(128, 128, 128, 0.596);
+    position: relative;
+    right: -7%;
+    top: 155px;
+}
+
+
+
+
+.all .main1 .rectangle1 .blue1 .p15{
+    float: right;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 13px;
+    position: relative;
+    top: -246px;
+    right: 46px;
+}
+
+
+
+
+.all .main1 .rectangle1 .blue1 .image1{
+    width: 20px;
+    position: relative;
+    top: 5px;
+    left: 133px;
+}
+
+
+
+
+.all .main1 .rectangle1 .blue1:hover{
+    background-color: rgba(22, 22, 180, 0.639);
+    transition: 0.1s;
+}
+
+
+
+
+.all .main1 .rectangle2{
+    width: 200px;
+    height: 200px;
+    background-color: rgba(255, 255, 255, 0.059);
+    border-radius: 23px;
+    float: right;
+    position: relative;
+    top: -115px;
+    right: 295px;
+    box-shadow: 0px 0px 1px 1px rgba(255, 255, 255, 0.219);
+    animation-name: rectangle2, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+@keyframes rectangle2{
+    
+    0%{
+        position: relative;
+        top: -115px;
+        right: -50px;
+    }
+
+        
+    100%{
+        position: relative;
+        top: -115px;
+        right: 295px;
+    }
+}
+
+
+
+
+
+.all .main1 .rectangle2 .small-circle2{
+    width: 25px;
+    height: 25px;
+    border-radius: 50px;
+    background-color: rgba(255, 255, 255, 0.16);
+    float: right;
+    position: relative;
+    top: 16px;
+    right: 160px;
+}
+
+
+
+
+
+
+.all .main1 .rectangle2 .small-circle2 .ic2{
+    width: 23px;
+    position: relative;
+    left: 1px;
+    top: 1px;
+}
+
+
+
+
+
+.all .main1 .rectangle2 .p16{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    float: right;
+    position: relative;
+    top: 3px;
+    right: 60px;
+}
+
+
+
+
+
+.all .main1 .rectangle2 .p17{
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-size: 40px;
+    float: right;
+    position: relative;
+    top: -35px;
+    right: 60px;
+
+}
+
+
+
+
+.all .main1 .rectangle2 .p18{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    float: right;
+    position: relative;
+    right: -108px;
+    font-size: 13px;
+    top: 13px;
+}
+
+
+
+
+
+.all .main1 .rectangle2 .p19{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    float: right;
+    position: relative;
+    right: 9px;
+    font-size: 12px;
+    top: -77px;
+}
+
+
+
+
+
+.all .main1 .rectangle2 .blue2{
+    width: 86%;
+    height: 30px;
+    background-color: rgb(22, 22, 180);
+    border-radius: 20px;
+    box-shadow: 0px 0px 2px 1px rgba(128, 128, 128, 0.596);
+    position: relative;
+    right: -7%;
+    top: 155px;
+}
+
+
+
+
+.all .main1 .rectangle2 .blue2 .p20{
+    float: right;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 13px;
+    position: relative;
+    top: -246px;
+    right: 46px;
+}
+
+
+
+
+.all .main1 .rectangle2 .blue2 .image2{
+    width: 20px;
+    position: relative;
+    top: 5px;
+    left: 133px;
+}
+
+
+
+
+.all .main1 .rectangle2 .blue2:hover{
+    background-color: rgba(22, 22, 180, 0.639);
+    transition: 0.1s;
+}
+
+
+
+
+.all .main1 .p21{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 13px;
+    color: white;
+    float: right;
+    position: relative;
+    top: 150px;
+    right: 640px;
+    animation-name: p21, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+@keyframes p21{
+
+    0%{
+        position: relative;
+        top: 200px;
+        right: 640px;
+        color: rgba(255, 255, 255, 0);
+    }
+
+
+    100%{
+        position: relative;
+        top: 150px;
+        right: 640px;
+        color: rgb(255, 255, 255);
+    }
+}
+
+
+
+
+
+.all .main1 .p22{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 13px;
+    color: white;
+    float: right;
+    position: relative;
+    top: 190px;
+    right: 556px;
+    animation-name: p22, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+@keyframes p22{
+
+    0%{
+        position: relative;
+        top: 240px;
+        right: 556px;
+        color: rgba(255, 255, 255, 0);
+    }
+
+
+    100%{
+        position: relative;
+        top: 190px;
+        right: 556px;
+        color: rgb(255, 255, 255);
+    }
+}
+
+
+
+
+
+.all .main1 .p23{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 13px;
+    color: white;
+    float: right;
+    position: relative;
+    top: 230px;
+    right: 395px;
+    animation-name: p23, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+@keyframes p23{
+
+    0%{
+        position: relative;
+        top: 280px;
+        right: 395px;
+        color: rgba(255, 255, 255, 0);
+    }
+
+
+    100%{
+        position: relative;
+        top: 230px;
+        right: 395px;
+        color: rgb(255, 255, 255);
+    }
+}
+
+
+
+
+
+.all .main1 .p24{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 13px;
+    color: white;
+    float: right;
+    position: relative;
+    top: 270px;
+    right: 271px;
+    animation-name: p24, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+@keyframes p24{
+
+    0%{
+        position: relative;
+        top: 320px;
+        right: 271px;
+        color: rgba(255, 255, 255, 0);
+    }
+
+
+    100%{
+        position: relative;
+        top: 270px;
+        right: 271px;
+        color: white;
+    }
+}
+
+
+
+
+
+.all .main1 .p25{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 13px;
+    color: white;
+    float: right;
+    position: relative;
+    top: 310px;
+    right: 200px;
+    animation-name: p25, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+@keyframes p25{
+
+    0%{
+        position: relative;
+        top: 360px;
+        right: 200px;
+        color: rgba(255, 255, 255, 0);
+    }
+
+
+    100%{
+        position: relative;
+        top: 310px;
+        right: 200px;
+        color: rgb(255, 255, 255);
+    }
+}
+
+
+
+
+
+.all .main1 .p26{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 13px;
+    color: white;
+    float: right;
+    position: relative;
+    top: 350px;
+    right: 12px;
+    animation-name: p26, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+@keyframes p26{
+
+    0%{
+        position: relative;
+        top: 400px;
+        right: 12px;
+        color: rgba(255, 255, 255, 0);
+    }
+
+
+    100%{
+        position: relative;
+        top: 350px;
+        right: 12px;
+        color: white;
+    }
+}
+
+
+
+
+
+.all .main1 .p27{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 13px;
+    color: white;
+    float: right;
+    position: relative;
+    top: 390px;
+    right: -81px;
+    animation-name: p27, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+@keyframes p27{
+
+    0%{
+        position: relative;
+        top: 440px;
+        right: -81px;
+        color: rgba(255, 255, 255, 0);
+    }
+
+
+    100%{
+        position: relative;
+        top: 390px;
+        right: -81px;
+        color: rgba(255, 255, 255);
+    }
+}
+
+
+
+
+
+.all .main1 .p28{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 13px;
+    color: white;
+    float: right;
+    position: relative;
+    top: 416px;
+    right: 567px;
+    animation-name: p28, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+@keyframes p28{
+
+    0%{
+        position: relative;
+        top: 456px;
+        right: 567px;
+        color: rgba(255, 255, 255, 0);
+    }
+
+
+    100%{
+        position: relative;
+        top: 416px;
+        right: 567px;
+        color: white;
+    }
+}
+
+
+
+
+
+.all .main1 .p29{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 13px;
+    color: white;
+    float: right;
+    position: relative;
+    top: 456px;
+    right: 503px;
+    animation-name: p29, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+@keyframes p29{
+
+    0%{
+        position: relative;
+        top: 506px;
+        right: 503px;
+        color: rgba(255, 255, 255, 0);
+    }
+
+
+    100%{
+        position: relative;
+        top: 456px;
+        right: 503px;
+        color: white;
+    }
+}
+
+
+
+
+
+.all .main1 .p30{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 13px;
+    color: white;
+    float: right;
+    position: relative;
+    top: 496px;
+    right: 351px;
+    animation-name: p30, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+@keyframes p30{
+
+    0%{
+        position: relative;
+        top: 546px;
+        right: 351px;
+        color: rgba(255, 255, 255, 0);
+    }
+
+
+    100%{
+        position: relative;
+        top: 496px;
+        right: 351px;
+        color: white;
+    }
+}
+
+
+
+
+
+.all .main1 .img1{
+    width: 25px;
+    float: right;
+    position: relative;
+    top: 131px;
+    right: 210px;
+    animation-name: img1, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+
+@keyframes img1{
+
+    0%{
+        position: relative;
+        top: 181px;
+        right: 210px;
+        color: rgba(255, 255, 255, 0);
+    }
+
+
+    100%{
+        position: relative;
+        top: 131px;
+        right: 210px;
+        color: white;
+    }
+}
+
+
+
+
+
+.all .main1 .img2{
+    width: 25px;
+    float: right;
+    position: relative;
+    top: 171px;
+    right: 210px;
+    animation-name: img2, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+
+
+@keyframes img2{
+
+    0%{
+        position: relative;
+        top: 221px;
+        right: 210px;
+        color: rgba(255, 255, 255, 0);
+    }
+
+
+    100%{
+        position: relative;
+        top: 171px;
+        right: 210px;
+        color: white;
+    }
+}
+
+
+
+
+
+
+.all .main1 .img3{
+    width: 25px;
+    float: right;
+    position: relative;
+    top: 211px;
+    right: 110px;
+    animation-name: img3, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+@keyframes img3{
+
+    0%{
+        position: relative;
+        top: 261px;
+        right: 110px;
+        color: rgba(255, 255, 255, 0);
+    }
+
+
+    100%{
+        position: relative;
+        top: 211px;
+        right: 110px;
+        color: white;
+    }
+}
+
+
+
+
+.all .main1 .img4{
+    width: 25px;
+    float: right;
+    position: relative;
+    top: 251px;
+    right: 120px;
+    animation-name: img4, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+@keyframes img4{
+
+    0%{
+        position: relative;
+        top: 301px;
+        right: 120px;
+        color: rgba(255, 255, 255, 0);
+    }
+
+
+    100%{
+        position: relative;
+        top: 251px;
+        right: 120px;
+        color: white;
+    }
+}
+
+
+
+
+
+.all .main1 .img5{
+    width: 25px;
+    float: right;
+    position: relative;
+    top: 291px;
+    right: 150px;
+    animation-name: img5, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+@keyframes img5{
+
+    0%{
+        position: relative;
+        top: 341px;
+        right: 150px;
+        color: rgba(255, 255, 255, 0);
+    }
+
+
+    100%{
+        position: relative;
+        top: 291px;
+        right: 150px;
+        color: white;
+    }
+}
+
+
+
+
+.all .main1 .img6{
+    width: 25px;
+    float: right;
+    position: relative;
+    top: 331px;
+    right: 10px;
+    animation-name: img6, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+
+@keyframes img6{
+
+    0%{
+        position: relative;
+        top: 381px;
+        right: 10px;
+        color: rgba(255, 255, 255, 0);
+    }
+
+
+    100%{
+        position: relative;
+        top: 331px;
+        right: 10px;
+        color: white;
+    }
+}
+
+
+
+
+
+.all .main1 .img7{
+    width: 25px;
+    float: right;
+    position: relative;
+    top: 371px;
+    right: 80px;
+    animation-name: img7, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+
+@keyframes img7{
+
+    0%{
+        position: relative;
+        top: 421px;
+        right: 80px;
+        color: rgba(255, 255, 255, 0);
+    }
+
+
+    100%{
+        position: relative;
+        top: 371px;
+        right: 80px;
+        color: white;
+    }
+}
+
+
+
+
+
+
+.all .main1 .img8{
+    width: 25px;
+    float: right;
+    position: relative;
+    top: 411px;
+    right: -30px;
+    animation-name: img8, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+
+
+@keyframes img8{
+
+    0%{
+        position: relative;
+        top: 461px;
+        right: -30px;
+        color: rgba(255, 255, 255, 0);
+    }
+
+
+    100%{
+        position: relative;
+        top: 411px;
+        right: -30px;
+        color: white;
+    }
+}
+
+
+
+
+
+
+.all .main1 .img9{
+    width: 25px;
+    float: right;
+    position: relative;
+    top: 451px;
+    right: 60px;
+    animation-name: img9, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+
+@keyframes img9{
+
+    0%{
+        position: relative;
+        top: 501px;
+        right: 60px;
+        color: rgba(255, 255, 255, 0);
+    }
+
+
+    100%{
+        position: relative;
+        top: 451px;
+        right: 60px;
+        color: white;
+    }
+}
+
+
+
+
+
+.all .main1 .img10{
+    width: 25px;
+    float: right;
+    position: relative;
+    top: 491px;
+    right: -54px;
+    animation-name: img10, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+@keyframes img10{
+
+    0%{
+        position: relative;
+        top: 541px;
+        right: -54px;
+        color: rgba(255, 255, 255, 0);
+    }
+
+
+    100%{
+        position: relative;
+        top: 491px;
+        right: -54px;
+        color: white;
+    }
+}
+
+
+
+
+.all .main1 .img11{
+    width: 21px;
+    float: right;
+    position: relative;
+    top: 133px;
+    right: -380px;
+}
+
+
+
+
+
+
+.all .main1 .img12{
+    width: 21px;
+    float: right;
+    position: relative;
+    top: 173px;
+    right: -400px;
+}
+
+
+
+
+
+
+.all .main1 .img13{
+    width: 21px;
+    float: right;
+    position: relative;
+    top: 213px;
+    right: -420px;
+}
+
+
+
+
+
+.all .main1 .img14{
+    width: 21px;
+    float: right;
+    position: relative;
+    top: 253px;
+    right: -441px;
+}
+
+
+
+
+
+.all .main1 .img15{
+    width: 21px;
+    float: right;
+    position: relative;
+    top: 293px;
+    right: -461px;
+}
+
+
+
+
+
+
+.all .main1 .img16{
+    width: 21px;
+    float: right;
+    position: relative;
+    top: 333px;
+    right: -482px;
+}
+
+
+
+
+
+
+
+.all .main1 .img17{
+    width: 21px;
+    float: right;
+    position: relative;
+    top: 373px;
+    right: -503px;
+}
+
+
+
+
+
+
+
+.all .main1 .img18{
+    width: 21px;
+    float: right;
+    position: relative;
+    top: 413px;
+    right: -523px;
+}
+
+
+
+
+
+
+
+.all .main1 .img19{
+    width: 21px;
+    float: right;
+    position: relative;
+    top: 453px;
+    right: -544px;
+}
+
+
+
+
+
+
+.all .main1 .img20{
+    width: 21px;
+    float: right;
+    position: relative;
+    top: 493px;
+    right: -565px;
+}
+
+
+
+
+
+
+
+.all .main1 .img21{
+    width: 21px;
+    float: right;
+    position: relative;
+    top: 113px;
+    right: -650px;
+}
+
+
+
+
+
+.all .main1 .img22{
+    width: 21px;
+    float: right;
+    position: relative;
+    top: 153px;
+    right: -671px;
+}
+
+
+
+
+
+
+.all .main1 .img23{
+    width: 21px;
+    float: right;
+    position: relative;
+    top: 193px;
+    right: -692px;
+}
+
+
+
+
+
+
+.all .main1 .img24{
+    width: 21px;
+    float: right;
+    position: relative;
+    top: 233px;
+    right: -712px;
+}
+
+
+
+
+
+
+.all .main1 .img25{
+    width: 21px;
+    float: right;
+    position: relative;
+    top: 273px;
+    right: -733px;
+}
+
+
+
+
+
+.all .main1 .img26{
+    width: 21px;
+    float: right;
+    position: relative;
+    top: 313px;
+    right: -754px;
+}
+
+
+
+
+
+.all .main1 .img27{
+    width: 21px;
+    float: right;
+    position: relative;
+    top: 353px;
+    right: -774px;
+}
+
+
+
+
+
+.all .main1 .img28{
+    width: 21px;
+    float: right;
+    position: relative;
+    top: 393px;
+    right: -794px;
+}
+
+
+
+
+
+.all .main1 .img29{
+    width: 21px;
+    float: right;
+    position: relative;
+    top: 433px;
+    right: -814px;
+}
+
+
+
+
+
+.all .main1 .img30{
+    width: 21px;
+    float: right;
+    position: relative;
+    top: 473px;
+    right: -835px;
+}
+
+
+
+
+.all .main1 .nav3{
+    width: var(--nav3-width);
+    height: var(--nav3-height);
+    background-color: var(--nav3-background);
+    box-shadow: 0px 0px 3px 1px gray;
+    border-radius: var(--nav3-radius);
+    float: right;
+    position: relative;
+    right: 3%;
+    top: 430px;
+    animation: nav3 1s alternate infinite;
+    overflow: hidden;
+}
+
+
+
+
+
+
+
+.all .main1 .nav3:hover{
+    background-color: rgb(22, 22, 180);
+    box-shadow: 0px 0px 3px 1px rgba(22, 22, 22, 0.719);
+    transition: 0.2s;
+}
+
+
+
+
+
+
+.all .main1 .nav3 .p31{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+    font-size: 18px;
+    float: left;
+    position: relative;
+    top: 25px;
+    left: 20px;
+    animation-name: p31, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+.all .main1 .nav3 .p32{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 13px;
+    float: left;
+    position: relative;
+    top: 48px;
+    left: -233px;
+    animation-name: p32, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+.all .main1 .nav3 .inp3{
+    width: 100px;
+    height: 32px;
+    background-color: rgb(52, 52, 52);
+    border-radius: 20px;
+    box-shadow: 0px 0px 3px 1px rgba(155, 155, 155, 0.363);
+    border: none;
+    float: left;
+    position: relative;
+    top: 47px;
+    left: 130px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 11px;
+    padding-right: 35px;
+    padding-top: 2px;
+    animation-name: inp3, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+.all .main1 .nav3 .img31{
+    width: 20px;
+    float: left;
+    position: relative;
+    left: 100px;
+    top: 53.5px;
+    animation-name: img31, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+.all .main1 .nav3 .inp3:hover{
+    background-color: rgb(91, 19, 125);
+    box-shadow: 0px 0px 3px 1px rgba(22, 22, 22, 0.719);
+    transition: 0.2s;
+}
+
+
+
+
+
+@keyframes nav3{
+
+    0%{
+        position: relative;
+        right: 3%;
+        top: 370px;
+        box-shadow: 0px 0px 3px 1px rgba(128, 128, 128, 0);
+    }
+
+
+    
+    100%{
+        position: relative;
+        right: 3%;
+        top: 430px;
+        box-shadow: 0px 0px 3px 1px gray;
+    }
+}
+
+
+
+
+
+@keyframes p31{
+
+    0%{
+        position: relative;
+        top: -30px;
+        left: 20px;
+    }
+
+
+    
+    100%{
+        position: relative;
+        top: 25px;
+        left: 20px;
+    }
+}
+
+
+
+
+
+@keyframes p32{
+
+    0%{
+        position: relative;
+        top: -5px;
+        left: -233px;
+    }
+
+
+    
+    100%{
+        position: relative;
+        top: 48px;
+        left: -233px;
+    }
+}
+
+
+
+
+
+@keyframes inp3{
+
+    0%{
+        position: relative;
+        top: -5px;
+        left: 130px;
+    }
+
+
+    
+    100%{
+        position: relative;
+        top: 47px;
+        left: 130px;
+    }
+}
+
+
+
+
+
+@keyframes img31{
+
+    0%{
+        position: relative;
+        left: 100px;
+        top: 1px;
+    }
+
+
+    
+    100%{
+        position: relative;
+        left: 100px;
+        top: 53.5px;
+    }
+}
+
+
+
+
+.all .main1 .right{
+    width: 49%;
+    height: 440px;
+    background-color: rgba(59, 32, 82, 0.438);
+    float: right;
+    position: relative;
+    right: 3%;
+    top: 520px;
+    border-radius: 20px;
+    z-index: 10;
+    box-shadow: 0px 0px 3px 1px rgba(189, 189, 189, 0.5);
+    animation-name: rightt, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+@keyframes rightt{
+
+    0%{
+        position: relative;
+        right: -50%;
+        top: 520px;
+    }
+
+
+    100%{
+        position: relative;
+        right: 3%;
+        top: 520px;
+    }
+
+}
+
+
+
+
+
+
+
+.all .main1 .right .img33{
+    width: 100%;
+    height: 100%;
+}
+
+
+
+
+
+
+.all .main1 .left{
+    width: 48%;
+    height: 440px;
+    background-color: rgba(80, 255, 121, 0);
+    float: right;
+    position: relative;
+    top: 520px;
+    left: 0px;
+    animation-name: leftt, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s ,0s;
+}
+
+
+
+
+
+@keyframes leftt{
+
+    0%{
+        position: relative;
+        top: 520px;
+        left: -500px;
+    }
+
+
+    100%{
+        position: relative;
+        top: 520px;
+        left: 0px;
+    }
+}
+
+
+
+
+
+.all .main1 .left .inp4{
+    width: 180px;
+    height: 32px;
+    background-color: rgb(0, 0, 0);
+    border-radius: 20px;
+    border: none;
+    box-shadow: 0px 0px 3px 1px rgba(155, 155, 155, 0.523);
+    float: left;
+    position: relative;
+    top: 90px;
+    left: 22px;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 12px;
+    padding-right: 32px;
+}
+
+
+
+
+
+.all .main1 .left .inp4:hover{
+    box-shadow: 0px 0px 3px 3px rgba(109, 109, 109, 0.767);
+}
+
+
+
+
+
+.all .main1 .left .img32{
+    width: 24px;
+    position: relative;
+    top: 95px;
+    right: 20px;
+}
+
+
+
+
+.all .main1 .left .p33{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+    font-size: 42px;
+    position: relative;
+    top: 76px;
+    left: 22px;
+}
+
+
+
+
+
+.all .main1 .left .p34{
+    font-size: 13px;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    position: relative;
+    left: 23px;
+}
+
+
+
+
+
+.all .main1 .pp1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    position: relative;
+    top: 1850px;
+    left: 60px;
+    font-size: 26px;
+    text-shadow: 0px 0px 10px rgba(177, 177, 177, 0.676);
+    animation: pp1 1.0s infinite alternate;
+}
+
+
+
+
+
+
+@keyframes pp1{
+
+    0%{
+        position: relative;
+        top: 1850px;
+        left: 60px;
+    }
+
+
+    100%{
+        position: relative;
+        top: 1830px;
+        left: 60px;
+    }
+}
+
+
+
+
+
+
+.all .main1 .pp2{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    position: relative;
+    top: 551px;
+    left: 310px;
+    font-size: 26px;
+    float: left;
+    text-shadow: 0px 0px 10px rgba(177, 177, 177, 0.676);
+    animation: pp2 1.0s infinite alternate;
+}
+
+
+
+
+
+
+@keyframes pp2{
+
+    0%{
+        position: relative;
+        top: 551px;
+        left: 310px;
+    }
+
+
+    100%{
+        position: relative;
+        top: 531px;
+        left: 310px;
+    }
+}
+
+
+
+
+
+.all .main1 .pp3{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    position: relative;
+    top: 551px;
+    left: 520px;
+    font-size: 26px;
+    float: left;
+    font-size: 26px;
+    float: left;
+    text-shadow: 0px 0px 10px rgba(177, 177, 177, 0.676);
+    animation: pp3 1.0s infinite alternate;
+}
+
+
+
+
+
+
+
+@keyframes pp3{
+
+    0%{
+        position: relative;
+        top: 551px;
+        left: 520px;
+    }
+
+
+    100%{
+        position: relative;
+        top: 531px;
+        left: 520px;
+    }
+}
+
+
+
+
+
+
+
+.all .main1 .pp4{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    position: relative;
+    top: 551px;
+    left: 703px;
+    font-size: 26px;
+    float: left;
+    text-shadow: 0px 0px 10px rgba(177, 177, 177, 0.676);
+    animation: pp4 1.0s infinite alternate;
+}
+
+
+
+
+
+
+@keyframes pp4{
+
+    0%{
+        position: relative;
+        top: 551px;
+        left: 703px;
+    }
+
+
+    100%{
+        position: relative;
+        top: 531px;
+        left: 703px;
+    }
+}
+
+
+
+
+
+
+.all .main1 .pp5{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    position: relative;
+    top: 1882px;
+    left: 43px;
+    font-size: 26px;
+    text-shadow: 0px 0px 10px rgba(177, 177, 177, 0.676);
+    animation: pp5 1.0s infinite alternate;
+}
+
+
+
+
+
+
+@keyframes pp5{
+
+    0%{
+        position: relative;
+        top: 1882px;
+        left: 43px;
+    }
+
+
+    100%{
+        position: relative;
+        top: 1902px;
+        left: 43px;
+    }
+}
+
+
+
+
+
+
+
+.all .main1 .pp6{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    position: relative;
+    top: 636px;
+    left: 38px;
+    font-size: 26px;
+    float: left;
+    text-shadow: 0px 0px 10px rgba(177, 177, 177, 0.676);
+    animation: pp6 1.0s infinite alternate;
+}
+
+
+
+
+
+@keyframes pp6{
+
+    0%{
+        position: relative;
+        top: 636px;
+        left: 38px;
+    }
+
+
+    100%{
+        position: relative;
+        top: 656px;
+        left: 38px;
+    }
+}
+
+
+
+
+
+.all .main1 .pp7{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    position: relative;
+    top: 636px;
+    left: 253px;
+    font-size: 26px;
+    float: left;
+    text-shadow: 0px 0px 10px rgba(177, 177, 177, 0.676);
+    animation: pp7 1.0s infinite alternate;
+}
+
+
+
+
+
+@keyframes pp7{
+
+    0%{
+        position: relative;
+        top: 636px;
+        left: 253px;
+    }
+
+
+    100%{
+        position: relative;
+        top: 656px;
+        left: 253px;
+    }
+}
+
+
+
+
+
+.all .main1 .pp8{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    position: relative;
+    top: 638px;
+    left: 445px;
+    font-size: 26px;
+    float: left;
+    text-shadow: 0px 0px 10px rgba(177, 177, 177, 0.676);
+    animation: pp8 1.0s infinite alternate;
+}
+
+
+
+
+
+
+@keyframes pp8{
+
+    0%{
+        position: relative;
+        top: 638px;
+        left: 445px;
+    }
+
+
+    100%{
+        position: relative;
+        top: 658px;
+        left: 445px;
+    }
+}
+
+
+
+
+
+.all .main1 .line{
+    width: 90%;
+    border-bottom: 1px solid rgba(255, 255, 255, 0);
+    position: relative;
+    left: 4%;
+    top: 1803px;
+    animation: line 1s infinite alternate;
+}
+
+
+
+
+
+@keyframes line{
+    100%{
+        box-shadow: 0px 0px 3px 2px rgb(212, 212, 212);
+        border-bottom: 3px solid rgb(125, 39, 138);
+    }
+}
+
+
+
+
+
+.all .main1 .chap{
+    width: 450px;
+    height: 460px;
+    background-color: rgba(0, 255, 255, 0);
+    position: relative;
+    top: 1970px;
+    left: 3%;
+    animation-name: chap, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+@keyframes chap{
+
+    0%{
+        position: relative;
+        top: 1970px;
+        left: -100%;
+    }
+
+
+    100%{
+        position: relative;
+        top: 1970px;
+        left: 3%;
+    }
+}
+
+
+
+
+
+.all .main1 .chap .p1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 45px;
+    color: white;
+    position: relative;
+    left: 20px;
+    top: 10px;
+}
+
+
+
+
+
+.all .main1 .chap input{
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    height: 30px;
+    background-color: rgb(22, 22, 180);
+    border-radius: 20px;
+    box-shadow: 0px 0px 2px 1px rgba(150, 150, 150, 0.596);
+    border: none;
+    width: 135px;
+    padding-right: 32px;
+    position: relative;
+    left: 38px;
+    top: -265px;
+}
+
+
+
+
+
+.all .main1 .chap input:hover{
+    background-color: rgba(22, 22, 180, 0.639);
+    transition: 0.1s;
+}
+
+
+
+
+
+
+.all .main1 .chap img{
+    width: 19px;
+    position: relative;
+    top: -260px;
+    right: -2px;
+}
+
+
+
+
+
+.all .main1 .rast{
+    width: 550px;
+    height: 460px;
+    background-color: rgba(225, 106, 9, 0);
+    position: relative;
+    top: 1510px;
+    left: 482px;
+    animation-name: rast, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+
+@keyframes rast{
+
+    0%{
+        position: relative;
+        top: 1510px;
+        left: 1082px;
+    }
+
+
+    100%{
+        position: relative;
+        top: 1510px;
+        left: 482px;
+    }
+}
+
+
+
+
+
+.all .main1 .rast .part1{
+    width: 100%;
+    height: 110px;
+    background-color: rgba(0, 255, 255, 0);
+    border-radius: 10px;
+    box-shadow: 0px 0px 3px 1px gray;
+}
+
+
+
+
+
+.all .main1 .rast .part1:hover{
+    background-color: rgb(22, 22, 180);
+    box-shadow: 0px 0px 3px 1px rgba(22, 22, 22, 0.719);
+    transition: 0.2s;
+}
+
+
+
+
+
+.all .main1 .rast .part1:hover{
+    background-color: rgb(22, 22, 180);
+    box-shadow: 0px 0px 3px 1px rgba(22, 22, 22, 0.719);
+    transition: 0.2s;
+}
+
+
+
+
+
+
+.all .main1 .rast .part1 .p1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    color: white;
+    position: relative;
+    top: 10px;
+    left: 14px;
+}
+
+
+
+
+
+
+.all .main1 .rast .part1 .p2{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 13px;
+    position: relative;
+    left: 15px;
+}
+
+
+
+
+
+.all .main1 .rast .part2:hover{
+    background-color: rgb(22, 22, 180);
+    box-shadow: 0px 0px 3px 1px rgba(22, 22, 22, 0.719);
+    transition: 0.2s;
+}
+
+
+
+
+
+.all .main1 .rast .part2{
+    width: 100%;
+    height: 70px;
+    background-color: rgba(42, 180, 180, 0);
+    border-radius: 10px;
+    box-shadow: 0px 0px 3px 1px gray;
+    position: relative;
+    top: -5px;
+}
+
+
+
+
+
+
+.all .main1 .rast .part2 pre{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    color: white;
+    position: relative;
+    top: 20px;
+    left: 14px;
+}
+
+
+
+
+
+.all .main1 .rast .part2 img{
+    width: 30px;
+    position: relative;
+    left: 500px;
+    top: -26px;
+}
+
+
+
+
+
+.all .main1 .rast .part3{
+    width: 100%;
+    height: 70px;
+    background-color: rgba(42, 180, 180, 0);
+    border-radius: 10px;
+    box-shadow: 0px 0px 3px 1px gray;
+    position: relative;
+    top: -10px;
+}
+
+
+
+
+
+
+.all .main1 .rast .part3:hover{
+    background-color: rgb(22, 22, 180);
+    box-shadow: 0px 0px 3px 1px rgba(22, 22, 22, 0.719);
+    transition: 0.2s;
+}
+
+
+
+
+
+.all .main1 .rast .part3 pre{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    color: white;
+    position: relative;
+    top: 20px;
+    left: 14px;
+}
+
+
+
+
+
+.all .main1 .rast .part3 img{
+    width: 30px;
+    position: relative;
+    left: 500px;
+    top: -26px;
+}
+
+
+
+
+
+.all .main1 .rast .part4{
+    width: 100%;
+    height: 70px;
+    background-color: rgba(42, 180, 180, 0);
+    border-radius: 10px;
+    box-shadow: 0px 0px 3px 1px gray;
+    position: relative;
+    top: -15px;
+}
+
+
+
+
+
+.all .main1 .rast .part4:hover{
+    background-color: rgb(22, 22, 180);
+    box-shadow: 0px 0px 3px 1px rgba(22, 22, 22, 0.719);
+    transition: 0.2s;
+}
+
+
+
+
+
+.all .main1 .rast .part4 pre{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    color: white;
+    position: relative;
+    top: 20px;
+    left: 14px;
+}
+
+
+
+
+
+.all .main1 .rast .part4 img{
+    width: 30px;
+    position: relative;
+    left: 500px;
+    top: -26px;
+}
+
+
+
+
+
+
+.all .main1 .rast .part5{
+    width: 100%;
+    height: 70px;
+    background-color: rgba(42, 180, 180, 0);
+    border-radius: 10px;
+    box-shadow: 0px 0px 3px 1px gray;
+    position: relative;
+    top: -20px;
+}
+
+
+
+
+
+.all .main1 .rast .part5:hover{
+    background-color: rgb(22, 22, 180);
+    box-shadow: 0px 0px 3px 1px rgba(22, 22, 22, 0.719);
+    transition: 0.2s;
+}
+
+
+
+
+
+.all .main1 .rast .part5 pre{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    color: white;
+    position: relative;
+    top: 20px;
+    left: 14px;
+}
+
+
+
+
+
+.all .main1 .rast .part5 img{
+    width: 30px;
+    position: relative;
+    left: 500px;
+    top: -26px;
+}
+
+
+
+
+
+.all .level{
+    width: 94%;
+    height: 390px;
+    background-color: rgba(67, 32, 103, 0.267);
+    position: relative;
+    left: 3%;
+    top: 1600px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 3px 1px rgba(216, 216, 216, 0.436);
+}
+
+
+
+
+.all .level .moraba{
+    width: 50px;
+    height: 50px;
+    background-color: rgba(0, 255, 255, 0);
+    border-radius: 7px;
+    position: relative;
+    left: 455px;
+    top: 70px;
+    box-shadow: 0px 0px 2px 1px rgba(216, 216, 216, 0.313);
+    animation-name: moraba, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+
+@keyframes moraba{
+
+    0%{
+        position: relative;
+        left: 455px;
+        top: -170px;
+    }
+
+
+    100%{
+            position: relative;
+            left: 455px;
+            top: 70px;
+    }
+}
+
+
+
+
+
+
+
+
+.all .level .moraba .im{
+    width: 100%;
+    position: relative;
+    top: -259px;
+}
+
+
+
+
+.all .level .ppp1{
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 35px;
+    position: relative;
+    left: 332px;
+    top: 40px;
+    animation-name: ppp1, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+@keyframes ppp1{
+
+    0%{
+        position: relative;
+        left: 332px;
+        top: -140px;
+    }
+
+
+    100%{
+        position: relative;
+        left: 332px;
+        top: 40px;
+    }
+}
+
+
+
+
+
+.all .level .ppp2{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 13px;
+    color: white;
+    position: relative;
+    left: 340px;
+    top: -30px;
+    animation-name: ppp2, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+
+@keyframes ppp2{
+
+    0%{
+        position: relative;
+        left: 340px;
+        top: -200px;
+    }
+
+
+    100%{
+        position: relative;
+        left: 340px;
+        top: -30px;
+    }
+}
+
+
+
+
+
+.all .level .inpp1{
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 13px;
+    height: 33px;
+    background-color: rgb(22, 22, 180);
+    border-radius: 20px;
+    border: none;
+    width: 120px;
+    box-shadow: 0px 0px 3px 1px rgba(220, 220, 220, 0.461);
+    padding-right: 33px;
+    position: relative;
+    left: 490px;
+    top: -45px;
+    animation-name: inpp1, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+@keyframes inpp1{
+
+    0%{
+        position: relative;
+        left: 490px;
+        top: -45px;
+    }
+
+
+    0%{
+        position: relative;
+        left: 1090px;
+        top: -45px;
+    }
+}
+
+
+
+
+
+.all .level .inpp1:hover{
+    background-color: rgba(22, 22, 180, 0.639);
+    transition: 0.1s;
+}
+
+
+
+
+.all .level .imgg1{
+    width: 23px;
+    position: relative;
+    top: -38px;
+    left: 455px;
+    animation-name: imgg1, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+@keyframes imgg1{
+
+    0%{
+        position: relative;
+        top: -38px;
+        left: 1055px;
+    }
+
+
+    100%{
+        position: relative;
+        top: -38px;
+        left: 455px;
+    }
+}
+
+
+
+
+
+
+.all .level .inpp2{
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 13px;
+    height: 33px;
+    background-color: rgba(22, 22, 180, 0);
+    border-radius: 20px;
+    border: none;
+    width: 130px;
+    padding-right: 32px;
+    position: relative;
+    top: -46px;
+    left: 200px;
+    animation-name: inpp2, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+
+@keyframes inpp2{
+
+    0%{
+        position: relative;
+        top: -46px;
+        left: -400px;
+    }
+
+
+    100%{
+        position: relative;
+        top: -46px;
+        left: 200px;
+    }
+}
+
+
+
+
+
+
+.all .level .inpp2:hover{
+    background-color: rgba(183, 183, 183, 0.281);
+    transition: 0.1s;
+}
+
+
+
+
+
+.all .level .imgg2{
+    width: 21px;
+    position: relative;
+    top: -40px;
+    left: 166px;
+    animation-name: imgg2, display;
+    animation-duration: 1s, 0s;
+    animation-delay: 0s, 0s;
+}
+
+
+
+
+
+@keyframes imgg2{
+
+    0%{
+        position: relative;
+        top: -40px;
+        left: -420px;
+    }
+
+
+    100%{
+        position: relative;
+        top: -40px;
+        left: 166px;
+    }
+}
+
+
+
+
+
+.all .main1 .pa1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 20px;
+    position: relative;
+    top: 1640px;
+    left: 40px;
+}
+
+
+
+
+
+
+.all .main1 .pa2{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 13px;
+    position: relative;
+    top: 1640px;
+    left: 40px;
+}
+
+
+
+
+
+.all .main1 .pa3{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 20px;
+        position: relative;
+        top: 1540px;
+        left: 650px;
+}
+
+
+
+
+
+
+.all .main1 .pa4{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 13px;
+    position: relative;
+    top: 1538px;
+    left: 650px;
+}
+
+
+
+
+
+.all .main1 .end1{
+    width: 240px;
+    height: 30px;
+    border-radius: 20px;
+    background-color: rgba(255, 228, 196, 0.107);
+    border: none;
+    position: relative;
+    top: 1550px;
+    left: 653px;
+    box-shadow: 0px 0px 3px 1px rgba(214, 214, 214, 0.511);
+    padding-left: 12px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+}
+
+
+
+
+
+.all .main1 .end1::placeholder{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+}
+
+
+
+
+
+.all .main1 .end2{
+    width: 100px;
+    height: 32px;
+    border-radius: 20px;
+    border: none;
+    box-shadow: 0px 0px 3px 1px rgba(213, 213, 213, 0.466);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    background-color: rgb(22, 22, 180);
+    position: relative;
+    top: 1550px;
+    left: 660px;
+}
+
+
+
+
+
+.all .main1 .end2:hover{
+    background-color: rgba(22, 22, 180, 0.639);
+    transition: 0.1s;
+}
+
+
+
+
+
+.all .main1 .pa5{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 20px;
+    position: relative;
+    top: 1649px;
+    left: 45px;
+}   
+
+
+
+
+
+.all .main1 .pa6{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 13px;
+    position: relative;
+    top: 1649px;
+    left: 46px;
+}   
+
+
+
+
+
+.all .main1 .pa7{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 13px;
+    position: relative;
+    top: 1649px;
+    left: 46px;
+}   
+
+
+
+
+
+.all .main1 .pa8{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 20px;
+    position: relative;
+    top: 1544px;
+    left: 300px;
+}   
+
+
+
+
+
+.all .main1 .pa9{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 13px;
+    position: relative;
+    top: 1544px;
+    left: 301px;
+}   
+
+
+
+
+
+.all .main1 .pa10{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 13px;
+    position: relative;
+    top: 1544px;
+    left: 301px;
+}   
+
+
+
+
+
+.all .main1 .pa11{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 13px;
+    position: relative;
+    top: 1544px;
+    left: 301px;
+}   
+
+
+
+
+
+.all .main1 .pa12{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 13px;
+    position: relative;
+    top: 1544px;
+    left: 301px;
+}   
+
+
+
+
+
+.all .main1 .pa13{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 20px;
+    position: relative;
+    top: 1385px;
+    left: 555px;
+}   
+
+
+
+
+
+.all .main1 .pa14{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 13px;
+    position: relative;
+    top: 1385px;
+    left: 556px;
+}   
+
+
+
+
+
+.all .main1 .pa15{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 13px;
+    position: relative;
+    top: 1385px;
+    left: 556px;
+}   
+
+
+
+
+
+.all .main1 .pa16{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 13px;
+    position: relative;
+    top: 1385px;
+    left: 556px;
+}   
+
+
+
+
+
+
+.all .main1 .pa17{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 20px;
+    position: relative;
+    top: 1250px;
+    left: 809px;
+}   
+
+
+
+
+
+.all .main1 .pa18{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 13px;
+    position: relative;
+    top: 1250px;
+    left: 810px;
+}   
+
+
+
+
+
+.all .main1 .pa19{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 13px;
+    position: relative;
+    top: 1250px;
+    left: 810px;
+}   
+
+
+
+
+
+.all .main1 .pa20{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 13px;
+    position: relative;
+    top: 1250px;
+    left: 810px;
+}   
+
+
+
+
+
+.all .main1 .linee{
+    width: 90%;
+    border-bottom: 3px solid white;
+    position: relative;
+    left: 5%;
+    top: 1340px;
+}
+
+
+
+
+
+.all .main1 .pa21{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 13px;
+    position: relative;
+    top: 1345px;
+    left: 55px;
+}   
+
+
+
+
+
+.all .main1 .pa21:hover{
+    color: rgb(89, 37, 138);
+    transition: 0.2s;
+    text-shadow: 0px 0px 1px rgb(123, 30, 185);
+}
+
+
+
+
+
+.all .main1 .pa22{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 13px;
+    position: relative;
+    top: 1318px;
+    left: 160px;
+}   
+
+
+
+
+
+.all .main1 .pa22:hover{
+    color: rgb(89, 37, 138);
+    transition: 0.2s;
+    text-shadow: 0px 0px 1px rgb(123, 30, 185);
+}
+
+
+
+
+
+
+.all .main1 .pa23{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 13px;
+    position: relative;
+    top: 1293px;
+    left: 460px;
+}   
+
+
+
+
+
+.all .main1 .pa23:hover{
+    color: rgb(89, 37, 138);
+    transition: 0.2s;
+    text-shadow: 0px 0px 1px rgb(123, 30, 185);
+}
+
+
+
+
+
+.all .main1 .pa24{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 13px;
+    position: relative;
+    top: 1265px;
+    left: 948px;
+}   
+
+
+
+
+
+.all .main1 .pa24:hover{
+    color: rgb(89, 37, 138);
+    transition: 0.2s;
+    text-shadow: 0px 0px 1px rgb(123, 30, 185);
+}
+
+
+
+
+
+.Sina{
+    width: var(--SignUp-width);
+    height: var(--SignUp-height);
+    background-color: var(--all-background);
+}
+
+
+
+
+
+.Sina .Sinaa{
+    width: 50%;
+    height: 80%;
+    background-color: var(--main1-background);
+    border-radius: var(--SignUp-radius);
+    position: relative;
+    left: 25%;
+    top: 10%;
+    box-shadow: 0px 0px 5px 1px rgba(196, 196, 196, 0.689);
+}
+
+
+
+
+
+.Sina .Sinaa .sina-p1{
+    color: rgb(34, 89, 113);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 60px;
+    float: right;
+    position: relative;
+    right: 225px;
+    top: -30px;
+}
+
+
+
+
+
+.Sina .Sinaa .sina-inp1{
+    width: 44%;
+    height: 30px;
+    border-radius: 30px;
+    border: none;
+    background-color: rgba(102, 46, 154, 0.249);
+    box-shadow: 0px 0px 3px 1px rgba(196, 196, 196, 0.689);
+    position: relative;
+    left: 27%;
+    top: 150px;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+}
+
+
+
+
+
+
+.Sina .Sinaa .sina-inp1::placeholder{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    text-shadow: 0px 0px 4px rgba(196, 196, 196, 0.893);
+}
+
+
+
+
+.Sina .Sinaa .dayereh1{
+    width: 30px;
+    height: 30px;
+    border-radius: 50px;
+    background-color: white;
+    position: relative;
+    left: 427px;
+    top: 119px;
+}
+
+
+
+
+
+.Sina .Sinaa .dayereh1 .sina-img1{
+    width: 100%;
+    height:100%;
+}
+
+
+
+
+
+.Sina .Sinaa .sina-inp2{
+    width: 44%;
+    height: 30px;
+    border-radius: 30px;
+    border: none;
+    background-color: rgba(102, 46, 154, 0.249);
+    box-shadow: 0px 0px 3px 1px rgba(196, 196, 196, 0.689);
+    position: relative;
+    left: 27%;
+    top: 150px;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+}
+
+
+
+
+
+
+.Sina .Sinaa .sina-inp2::placeholder{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    text-shadow: 0px 0px 4px rgba(196, 196, 196, 0.893);
+}
+
+
+
+
+
+
+.Sina .Sinaa .dayereh2{
+    width: 30px;
+    height: 30px;
+    border-radius: 50px;
+    background-color: white;
+    position: relative;
+    left: 427px;
+    top: 119px;
+}
+
+
+
+
+
+
+.Sina .Sinaa .dayereh2 .sina-img2{
+    width: 100%;
+    height:100%;
+}
+
+
+
+
+
+.Sina .Sinaa .sina-inp3{
+    width: 44%;
+    height: 30px;
+    border-radius: 30px;
+    border: none;
+    background-color: rgba(102, 46, 154, 0.249);
+    box-shadow: 0px 0px 3px 1px rgba(196, 196, 196, 0.689);
+    position: relative;
+    left: 27%;
+    top: 150px;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+}
+
+
+
+
+
+
+.Sina .Sinaa .sina-inp3::placeholder{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    text-shadow: 0px 0px 4px rgba(196, 196, 196, 0.893);
+}
+
+
+
+
+
+
+.Sina .Sinaa .dayereh3{
+    width: 30px;
+    height: 30px;
+    border-radius: 50px;
+    background-color: white;
+    position: relative;
+    left: 427px;
+    top: 119px;
+}
+
+
+
+
+
+
+.Sina .Sinaa .dayereh3 .sina-img3{
+    width: 95%;
+    height:95%;
+    position: relative;
+    top: 1px;
+    left: 1px;
+}
+
+
+
+
+
+
+.Sina .Sinaa .sina-inp4{
+    width: 100px;
+    height: 30px;
+    border: none;
+    border-radius: 30px;
+    background-color: white;
+    color: rgb(55, 27, 82);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    position: relative;
+    top: 100px;
+    left: 210px;
+}
+
+
+
+
+
+
+
+.Sina .Sinaa .sina-inp4:hover{
+    background-color: black;
+    transition: 0.2s;
+}
+
+
+
+
+
+
+.Sina .Sinaa .sina-inp5{
+    width: 100px;
+    height: 30px;
+    border: none;
+    border-radius: 30px;
+    background-color: rgb(34, 89, 113);
+    color: rgb(255, 255, 255);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    position: relative;
+    top: 100px;
+    left: 220px;
+}
+
+
+
+
+
+
+
+.Sina .Sinaa .sina-inp5:hover{
+    background-color: black;
+    color: rgb(34, 89, 113);
+    transition: 0.2s;
+}
+
+
+
+
+
+
+.Sina .Sinaa .sina-img4{
+    width: 60px;
+    position: relative;
+    top: 190px;
+    left: 78px;
+}
+
+
+
+
+
+.Sina .Sinaa .sina-p2{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 35px;
+    text-shadow: 0px 4px 10px rgb(67, 33, 98);
+    color: rgb(255, 255, 255);
+    position: relative;
+    left: 242px;
+    top: 160px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@keyframes display{
+
+    0%{
+        display: none;
+    }
+
+
+    100%{
+        display: none;
+    }
+}
+
+
+
+
+
+
+
+
+
+
